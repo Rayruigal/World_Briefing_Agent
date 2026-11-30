@@ -1,0 +1,140 @@
+Date: 2026-11-30
+
+Geopolitics & Diplomacy
+• Spain’s conservative People’s Party is seeking a governing deal with far-right Vox after a contentious election, as coalition talks focus on immigration and the outgoing prime minister steps down as party leader.
+• Nvidia CEO Jensen Huang heads to Washington for congressional hearings, while the company unveils new export-control compliance roles amid scrutiny over China access to advanced AI chips.
+• Kosovo, Albania and Morocco joined the Board of Peace effort to stand up a Gaza “Stabilization Force,” as Israeli political talks continue and opposition figure Naftali Bennett reportedly sought UAE backing for a unity government.
+• China announced North Korean leader Kim Jong Un will make a state visit, signaling deepening Beijing–Pyongyang ties.
+• A French court rejected Nicolas Sarkozy’s appeal in the Libya campaign financing case, and the ICC’s trial of former Philippine President Rodrigo Duterte opens over alleged crimes against humanity in his “drug war.”
+Why it matters: Power shifts and coalition trade-offs in Europe, tech geopolitics in Washington–Beijing, and post-conflict management in Gaza underscore a volatile diplomatic landscape with global economic and security implications.
+https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1
+https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1
+https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss
+https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit
+https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss
+
+Society & Human Rights
+• Press freedom advocates criticized Ukraine’s move to restrict reporting on the impact of Russian strikes; in France, MEP Rima Hassan received a suspended sentence for “glorifying terrorism,” intensifying speech debates.
+• Sudan’s war-scarred communities face a quiet mental-health crisis, while residents near Congo cobalt mines allege toxic pollution is poisoning lives amid the global battery metals race.
+• North Carolina police opened an internal probe after video showed a woman dragged from her home; Spain’s Vox doubled down on “remigration” rhetoric as it seeks leverage in coalition talks.
+• The BBC’s director general warned of a “spiral of decline” under the current funding model as the UK weighs extending the license fee to streamers.
+Why it matters: Democratic norms, media freedoms, and social protections are under strain as conflicts, political polarization, and the energy transition reshape daily life and civil rights worldwide.
+https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss
+https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss
+https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives
+https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged
+https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down
+
+Armed Conflict & Security
+• Ghana limited bank withdrawals after a cyberattack disrupted digital payments across banks and platforms.
+• Bolivia deployed the army nationwide as transport unions launched an indefinite strike over a diesel price hike.
+• Chicago’s Cook County Circuit Court shifted to paper-only operations after a cybersecurity incident took case systems offline.
+Why it matters: Cyber and domestic security disruptions are increasingly intersecting with economic stability and public services, testing governments’ crisis response.
+https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss
+https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss
+https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings
+
+Climate & Environment
+• Los Angeles officials urged residents to work from home as a powerful El Niño-fueled storm approaches, days after a quake that produced 100+ aftershocks.
+• A US permitting overhaul looms as the project queue trends dirtier with gas growth despite abundant solar and batteries; campaigners in the UK won limits on a noisy warehouse expansion.
+• Germany’s coalition agreed in principle to reform renewable subsidies; Australia faces looming power shortfalls and scrutiny of cost overruns at Snowy Hydro.
+• El Niño is driving Amazon drought while Europe braces for a deep cold snap; fisheries are adopting AI, satellite internet and robotics to boost catches and protect species.
+• Spain’s political shift raises questions for its climate and energy trajectory.
+Why it matters: Extreme weather, energy security, and policy choices are reshaping economies and ecosystems, with trade-offs between speed, reliability, and decarbonization.
+https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work
+https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters
+https://www.bloomberg.com/news/articles/2026-11-30/german-coalition-agrees-on-reform-of-renewable-energy-subsidies
+https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap
+https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy
+
+Artificial Intelligence
+• Nvidia’s Jensen Huang faces congressional grilling as the company adds a chief compliance officer and other roles to tighten AI chip export controls and curb diversion to restricted markets.
+• Anthropic delayed pretraining of its next model by at least six weeks and proposed “speed limits” on frontier AI, fueling debate over safety legislation and AI’s development pace.
+• Apple struck licensing deals with major publishers to improve Siri AI answers; Google reversed a controversial AI training policy, and OpenAI accused Apple of stifling its hardware ambitions.
+• Amazon launched AI-native Docs, Sheets and Slides via AWS “Quick,” intensifying competition with Microsoft and Google in productivity software.
+• Researchers probed AI’s potential threat to post-quantum encryption and introduced slow but private encrypted AI chat; studies highlighted how scientists use AI to write, analyze and code.
+Why it matters: A rapid mix of policy scrutiny, safety pushes, and product rollouts is redefining competitive dynamics, national security concerns, and trust in AI systems.
+https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss
+https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1
+https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/
+https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/
+https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/
+
+Economy & Markets
+• The Trump-backed World Liberty Financial token plunged more than 50%, leaving a $105 million lending pool with virtually no liquidity available to lenders.
+• US tech stocks rose to close a volatile month as investors weighed AI winners and the looming Nvidia hearings.
+• LVMH appointed Damien Bertrand CEO of Louis Vuitton amid soft Chinese demand; Nvidia moved to tighten chip tracking and compliance.
+• Editorial voices called for updating the US financial system’s safeguards for the AI era.
+Why it matters: AI-driven market swings, crypto fragility, and luxury demand shifts highlight how policy, technology, and consumer behavior are reshaping risk and growth.
+https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1
+https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html
+https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1
+https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo
+https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+
+Science & Technology
+• iFixit’s teardown of the revised Switch 2 shows easier battery swaps, a win for device longevity and right-to-repair advocates.
+• AI advances are catalyzing discovery and startups: an AI-led chemistry reaction (Google/Molecule.one), Caelus Space predicting structural failures from orbit, and next-gen CPU startup Nuvacore reaching a $2.2B valuation.
+• Space highlights: SpaceX launched a classified US Space Force mission; Hubble spotlighted a Milky Way-like galaxy; LISA could find exoplanets via gravitational waves; astronomers found a white dwarf that survived its own supernova.
+• Hardware/security research progressed with methods to study DDR5 Rowhammer despite on-die ECC and wafer-scale opto-memristive devices for reservoir computing.
+Why it matters: Smarter tools, resilient hardware, and space science breakthroughs are accelerating innovation while raising new reliability and security questions.
+https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap
+https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/
+https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/
+https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video
+https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/
+
+Entertainment
+• Star Wars: Starfighter’s first teaser introduces Ryan Gosling’s new hero and promises an “entirely new era” for the franchise.
+• Apple Music Replay 2026 adds a year-round “All Time” dashboard, surfacing lifetime listening stats.
+• ABC is developing a medical thriller series “Dunbar,” while Netflix brings in former Warner Bros. film chiefs Mike De Luca and Pam Abdy to launch a new label.
+• Variety and other outlets previewed “Dune: Part Three” behind-the-scenes through a forthcoming art book.
+Why it matters: Franchises are resetting, streaming platforms are reshaping leadership and slates, and music platforms continue to push personalized engagement.
+https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling
+https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/
+https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time
+https://variety.com/2026/tv/news/dunbar-medical-thriller-series-abc-1236960401/
+https://www.hollywoodreporter.com/movies/movie-news/mike-de-luca-pam-abdy-netflix-movies-1236736254/
+
+Other
+• Google expanded SMS verification options to help users unlock suspended accounts more quickly.
+• Rolling Stone highlighted top editor-tested carry-on suitcases as travel demand stays high.
+Why it matters: Better account recovery bolsters digital resilience, while consumer spending remains focused on travel convenience and value.
+https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/
+https://www.rollingstone.com/product-recommendations/lifestyle/best-carry-on-luggage-1192963/
+
+Sports
+• Manchester United sit second-bottom of the Premier League, prompting questions over tactics, January spending, and relegation risk.
+• Manchester City asked the referees’ body for explanations on five incidents from their draw with Arsenal.
+• F1’s Qatar race drew critiques that the circuit favors motorbikes, as George Russell’s poor luck persisted.
+• Defending darts champion Luke Littler opens against Christian Kist; snooker and rugby saw standout autumn performers and injury updates.
+Why it matters: High-stakes decisions in football and motorsport reflect the thin margins between success and setbacks for elite teams and athletes.
+https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss
+https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/
+https://www.bbc.co.uk/sport/darts/articles/cjqlq9kw1ydwo?at_medium=RSS&at_campaign=rss
+
+Art & Culture
+• A new account of Nobel laureate Frances Arnold highlights how literary ideas informed her scientific breakthroughs.
+• Four Hawaiian women earned the sacred pwo navigator role, reviving traditional wayfinding and leadership on the Pacific.
+• Vogue spotlighted interiors and cultural travel—from Wes Gordon’s home to Ireland’s libraries and England’s Gingerbread House Festival—while Rizzoli readied a Virgil Abloh working archive by Christina Paik.
+Why it matters: Cultural heritage, design, and archival projects connect past and present, informing identity and creative practice.
+https://www.nature.com/articles/d41586-026-03883-6
+https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo
+https://www.vogue.com/article/the-best-way-to-visit-ireland-through-its-libraries
+https://hypebeast.com/2026/11/christina-paik-rizzoli-kiss-cry-virgil-abloh-a-working-archive
+
+Health & Pandemic
+• A small trial found that head cooling reduced symptoms among people with moderate-to-severe depression, bolstering interest in cold-based therapies.
+• Scientists identified an inflammatory pathway in uveitis that may offer a route to prevent blindness; a Nature correction noted findings on immune history training lung macrophages for viral tolerance.
+Why it matters: Targeted anti-inflammatory strategies and novel adjunct therapies could improve outcomes in mental health and vision-threatening conditions.
+https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+https://lifespan.io/preventing-blindness-by-targeting-inflammation/
+https://www.nature.com/articles/s41586-026-11319-4
+
+Longevity & Anti-Aging
+• Researchers advocate grip strength, chair stands, and gait speed as practical, robust aging biomarkers that often rival complex “aging clocks.”
+• Aging tissue signaling biases bone remodeling toward loss, contributing to osteoporosis and pointing to signaling-targeted therapies.
+Why it matters: Simple clinical measures and signaling-focused interventions could speed evaluation and treatment of age-related decline.
+https://www.fightaging.org/archives/2026/11/advocacy-for-measures-of-physical-capacity-as-biomarkers-of-aging/
+https://www.fightaging.org/archives/2026/11/contributions-to-osteoporosis-from-the-aged-tissue-signaling-environment/
