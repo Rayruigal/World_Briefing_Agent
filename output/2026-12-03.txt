@@ -1,0 +1,98 @@
+Society & Human Rights
+• The US Supreme Court heard closely watched arguments on whether bans on assault-style rifles like AR-15s are constitutional, highlighting divisions on gun control. 
+• Hundreds are feared dead after a boat carrying around 300 people from Senegal was involved in a tragic incident off Mauritania. 
+• US Congress voted in rare bipartisan fashion to release additional Jeffrey Epstein files, pressing for transparency in the case. 
+• Italy’s deputy prime minister Matteo Salvini stoked controversy by calling Islam the country’s “number one problem,” amid campaigning. 
+• A major analysis found people in the Global South are severely underrepresented in clinical trials, exposing inequities in global health research. 
+Why it matters: Rights, safety, and representation are being tested across courts, migration routes, politics, and global health systems. 
+Sources: https://www.bbc.co.uk/news/articles/c3174x15x75wo https://www.bbc.co.uk/news/videos/cqy80jm9497go https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem https://www.science.org/content/article/people-global-south-are-severely-underrepresented-clinical-trials
+
+Armed Conflict & Security
+• Russian strikes across Ukraine killed at least 25 people, with debris damaging the German embassy in Kyiv, according to officials. 
+• Debris from an intercepted Houthi missile injured four in Riyadh, Saudi Arabia, underscoring regional spillover risks. 
+• In New Jersey, two children and a police officer were killed by a gunman who was later fatally shot by authorities. 
+Why it matters: Intensifying attacks and violent incidents underscore persistent instability from war fronts to domestic security. 
+Sources: https://www.bbc.co.uk/news/articles/cx7v2m90p87qo https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo
+
+Geopolitics & Diplomacy
+• At a NATO summit, US Secretary of State Rubio warned Russia’s war in Ukraine risks spreading beyond Ukraine, raising allied concerns. 
+• Congressional scrutiny of Nvidia intensified as lawmakers said the company’s top lawyer contradicted CEO Jensen Huang over China-related chip diversion and national security issues. 
+• The Trump administration urged changes to ICC Rome Statute rules despite the US not being an ICC member, drawing criticism. 
+• India’s plan to expand parliament and redraw districts could shift political power toward populous northern states, sparking representation concerns. 
+• China and North Korea vowed deeper cooperation during Kim Jong Un’s state visit to Beijing. 
+Why it matters: Strategic alignments, tech-security tensions, and institutional rule changes are reshaping global power dynamics. 
+Sources: https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea
+
+Economy & Markets
+• Nvidia’s China exposure and potential chip diversion dominated Capitol Hill, with lawmakers saying counsel testimony conflicted with CEO statements, adding to market uncertainty around AI supply chains. 
+• Salesforce shares fell after a weak revenue outlook despite a Q3 beat, highlighting enterprise demand jitters. 
+• A global forecast projects 89 million net new jobs by 2032, but warns of a large skills gap as AI reshapes roles. 
+• UK petrol prices fell a record 16p per litre in November, though pump costs remain elevated amid renewed oil volatility. 
+• Arm CEO Rene Haas secured a pay package potentially making him among the US’s highest-paid executives; Buffett’s estate leaves charities with an $8bn annual giveaway obligation. 
+Why it matters: Tech geopolitics, corporate guidance, and talent mismatches are steering market sentiment and long-term growth. 
+Sources: https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b
+
+Art & Culture
+• Pakistani love song “Alfaaz” surpassed 100 million Spotify streams, resonating across India and Pakistan as a symbol of cross-border cultural exchange. 
+• Chanel’s Métiers d’art 2027 show in Rome spotlighted artisanal maisons with Renaissance-inspired textiles and embellishments. 
+• Children engaged in space-focused art projects to imagine exoplanets, blending science and creativity. 
+Why it matters: Cultural works can bridge divides and inspire new generations while showcasing the enduring value of craftsmanship. 
+Sources: https://www.aljazeera.com/video/newsfeed/2026/12/3/how-a-pakistani-love-song-brought-indians-and-pakistanis-together https://hypebeast.com/2026/12/chanel-tribute-eternal-city-metiers-dart-2027-show-rome-runway-collection https://www.space.com/space-exploration/kids-find-alien-earths-through-art-space-photo-of-the-day-for-dec-2-2026
+
+Sports
+• Mauricio Pochettino has made the worst start by a Manchester United manager in 105 years, with a “must-win” match ahead. 
+• Rugby union faces scrutiny over long-haul travel after England’s 26,663-mile summer schedule was deemed “brutal.” 
+• Arsenal’s fourth straight draw highlighted persistent finishing issues; Liverpool’s late win over Sunderland sparked debate over an earlier goal decision. 
+Why it matters: Elite sport is balancing performance pressures, officiating controversies, and sustainability concerns around travel. 
+Sources: https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po https://www.aljazeera.com/video/newsfeed/2026/12/3/pochettino-makes-worst-man-utd-start-in-105-years https://www.bbc.co.uk/sport/rugby-union/articles/c64gnkkyjnk0o https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o
+
+Artificial Intelligence
+• Major tech firms, including Microsoft, Google, OpenAI and Anthropic, urged rapid migration to post-quantum cryptography to counter future AI-enabled threats. 
+• Google launched Gemini 4 Live, a faster voice AI with “proactive video” for real-time camera or screen analysis. 
+• Meta will demote “unlabeled realistic AI content” from Instagram recommendations and expand labeling requirements for photorealistic AI images. 
+• OpenAI’s Dots agent is rolling out to ChatGPT Plus, broadening access to low-cost AI assistants. 
+• Security and ethics remained in focus, from Perplexity thwarting an autonomous AI hacking attempt to China planning rules curbing “excessive emotional companionship” with robots. 
+Why it matters: As AI grows more capable, security hardening, transparency, and policy guardrails are becoming urgent. 
+Sources: https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/ https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/ https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b
+
+Climate & Environment
+• Europe’s planned AI datacenter buildout could add 116 million tonnes of annual emissions by 2035—akin to Belgium’s yearly output. 
+• Australia approved the largest coalmine expansion in New South Wales history, potentially adding more than 800 million tonnes of climate pollution through 2045. 
+• Amazon agreed to pay $20 million and stop improper hazardous waste disposal in California after state investigations. 
+• Southern California endured severe flooding, with El Niño-driven Kelvin waves lifting sea levels 12–16 inches along the coast. 
+• Los Angeles opened the world’s largest wildlife bridge, enabling safe animal passage over a 10-lane freeway. 
+Why it matters: Policy choices, infrastructure, and tech growth trajectories will determine whether emissions fall or rise amid mounting climate impacts. 
+Sources: https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/ https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/ https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing
+
+Science & Technology
+• A senior Pentagon official confirmed reports China tested a space weapon in October, heightening concerns over orbital security. 
+• Europe’s Gaia mission unveiled data pointing to thousands of giant exoplanets and a vast new stellar map of 2.8 billion stars. 
+• Researchers advanced alternatives to copper for on-chip wiring, potentially easing performance bottlenecks at nanoscale. 
+• Uber riders in Las Vegas can now hail fully driverless robotaxis via Motional, expanding autonomous ride-hailing. 
+• Leading firms and the NSA pressed for accelerated adoption of post-quantum cryptography standards to secure communications. 
+Why it matters: Breakthroughs and threats in space, semiconductors, autonomy, and encryption are redefining technological capabilities and risks. 
+Sources: https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/ https://www.science.org/content/article/european-satellite-reveals-trove-giant-planets https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/ https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/ https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
+
+Entertainment
+• Denis Villeneuve’s Dune: Part Three premiered to strong early reactions praising spectacle and performances by Timothée Chalamet and Zendaya. 
+• Twitch CEO Dan Clancy will step down after nearly four years, with a successor to be named. 
+• Spotify Wrapped 2026 rolled out with new interactive features, as Bad Bunny became the most-streamed global artist for a record fifth time. 
+• GameStop is auctioning the “Game Informer Vault,” a trove of 14,000 cataloged gaming items from the magazine’s archives. 
+Why it matters: Streaming leadership changes, franchise films, and platform trends signal shifting audience habits and industry strategies. 
+Sources: https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067/ https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down https://hypebeast.com/2026/12/bad-bunny-makes-history-spotify-most-streamed-global-artist-wrapped-2026 https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction
+
+Health & Pandemic
+• Independent testing by University of Iowa scientists corroborated EPA findings that an Army detonation of lead azide did not spread toxic lead dust across southeastern Iowa. 
+• As measles resurges, experts outlined updated guidance on adult vaccination and protection, noting complex booster considerations. 
+• One in five adults in Rohingya refugee camps in Bangladesh has hepatitis C, triggering major efforts to diagnose and treat infections. 
+• The UK’s NHS will make Wegovy (semaglutide) available in 2027 for a severe form of fatty liver disease. 
+• The EPA will host a paraquat roundtable with RFK Jr amid Parkinson’s disease concerns tied to the herbicide. 
+Why it matters: Public health responses are adapting to resurgent infections, chronic disease treatments, and environmental health risks. 
+Sources: https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/ https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/ https://www.science.org/content/article/refugee-camps-bangladesh-one-five-adults-has-hepatitis-c https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/ https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease
+
+Longevity & Anti-Aging
+• Researchers proposed a comprehensive framework for T cell aging, synthesizing mechanisms behind age-related immune dysfunction. 
+• Overexpressing ERRγ in mice slowed age-related loss of muscle function, suggesting a potential path to combat sarcopenia. 
+• Reducing LRRK2 expression mitigated cellular damage caused by progerin, offering insight into mechanisms relevant to accelerated and normal aging. 
+Why it matters: Understanding and modulating aging pathways could delay frailty and extend healthy years. 
+Sources: https://www.fightaging.org/archives/2026/12/a-framework-for-t-cell-aging-also-a-tour-of-mechanisms-of-t-cell-aging/ https://www.fightaging.org/archives/2026/12/overexpression-of-err%ce%b3-slows-loss-of-muscle-function-in-aged-mice/ https://www.fightaging.org/archives/2026/12/reduced-lrrk2-expression-protects-against-the-harms-caused-by-progerin/
