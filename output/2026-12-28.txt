@@ -1,0 +1,143 @@
+Geopolitics & Diplomacy
+• The U.S. carried out a “precision strike” on a Cuban naval shipyard, drawing swift international condemnation as Havana called the action unjustified; some U.S. lawmakers criticized the lack of congressional authorization while Cuban Americans in Miami rallied in support.
+• Analysts questioned the evidence for a Cuban drone threat, with experts suggesting the program’s capabilities were limited despite Washington’s national security claims.
+• President Trump said he won’t sign, but will allow, a bill tightening AI chip export controls on China to become law, as Singapore charged Megaspeed over alleged Nvidia chip transfers, signaling intensifying enforcement of tech export regimes.
+• U.S. public support for direct intervention in a China–Taiwan conflict has softened amid conflict fatigue, even as overall backing remains relatively high.
+• Ousted Bangladeshi leader Sheikh Hasina was denied re-entry and vowed to try again, while Serbia’s student-led movement claimed a landslide presidential win.
+Why it matters: Escalation over Cuba, tightening tech export controls, and shifting public opinion on Taiwan underscore a fraught geopolitical environment with heightened risk of miscalculation and policy whiplash.
+https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba
+https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss
+https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1
+https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
+https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1
+https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1
+
+Armed Conflict & Security
+• The U.S. strike on a Cuban naval facility in Havana reportedly targeted drones and missiles; witnesses reported drones and explosions as Cuba vowed to avoid escalation, and analyses probed the rationale and likely next steps.
+• Yemen’s government claimed advances against Houthi positions amid intensified fighting, while Sudan’s prospects for a 2027 peace remain tied to military calculus and external actors.
+• Russia stepped up attacks on Ukraine alongside mounting economic strain; Asia-Pacific ended 2026 on heightened cyber alert after major breaches and an AI-assisted attack in China’s payments sector.
+• Japan executed two men, including one convicted of a mass killing; defense stocks rose on the Cuba news while Nvidia fell on chip curbs concerns.
+Why it matters: The Cuba strike and concurrent regional flashpoints illustrate widening security risks spanning kinetic conflict, cyber operations, and domestic instability.
+https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss
+https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike
+https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss
+https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss
+https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
+https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video
+
+Economy & Markets
+• Singapore charged Megaspeed over alleged illegal transfers of Nvidia-powered servers, the first criminal action tied to suspected smuggling to China.
+• U.S. equity futures fell after the Cuba strike and signals that chip export curbs will proceed; defense names gained while Nvidia slipped.
+• China is easing its infrastructure spending spree as growth leans heavily on exports, adding pressure to domestic demand.
+• Ericsson urged consolidation among European telecoms to compete with larger rivals and Starlink’s growing footprint.
+• India’s Tata Trusts face a Jan. 15 deadline from a charities regulator to resolve internal disputes, intensifying governance scrutiny.
+Why it matters: Tech export enforcement, geopolitical shocks, and strategic sector shifts are shaping market sentiment and industrial competitiveness as 2027 approaches.
+https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss
+https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-today-alphabet-coinbase-lockheed-martin-nvidia
+https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1
+https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a
+https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes
+
+Society & Human Rights
+• Indian police detained students protesting the U.S. strike on Cuba; in Dhaka, protesters demolished an Awami League office amid tensions over Sheikh Hasina’s possible return.
+• Political rifts spilled into Israeli classrooms after a teacher’s remarks sparked a student brawl.
+• An Indian nun who accused a bishop of rape launched a clothing brand, while a UK project to shape Black history teaching aims to influence the national curriculum by 2029.
+• Rolling crackdowns on homeless encampments are prompting organized pushback in U.S. cities.
+Why it matters: Societal polarization and accountability movements are intensifying, with protests and policy initiatives testing institutions from schools to city halls.
+https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss
+https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss
+https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss
+https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand
+https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office
+https://www.rollingstone.com/politics/politics-features/homeless-fighting-back-encampment-sweeps-1235677029/
+
+Artificial Intelligence
+• Trump will allow tougher AI chip export controls targeting China to become law without his signature, signaling continued limits on advanced AI hardware access.
+• Singapore charged Megaspeed in a U.S.-linked probe over alleged illegal transfers of Nvidia AI chips, highlighting rising compliance risks.
+• Google is adding guardrails to Gemini to prevent weakening cryptography, amid broader 2026 shifts where AI reshaped security practices.
+• Neuromorphic chips could reach consumers by 2027 for low-power, on-device AI; AI agents helped researchers win a top cosmology challenge; South Korea’s AI boom reshaped education and industry.
+Why it matters: Governance of AI hardware and model safety is tightening as AI’s rapid diffusion into security, science, and consumer tech accelerates systemic risk and opportunity.
+https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips
+https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+https://spectrum.ieee.org/neuromorphic-gadgets
+https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html
+
+Health & Pandemic
+• Congo’s Health Ministry reported 14,001 confirmed Ebola cases and 7,066 deaths since May, underscoring a prolonged outbreak.
+• Bayer will resume accepting UK patients into free early-access drug schemes after the government lifted VAT on such treatments.
+• Far-UVC lighting is emerging as a potential tool to disinfect indoor air, while psychedelic therapeutics could see landmark U.S. approvals in 2027.
+Why it matters: Persistent outbreaks and evolving health technologies are reshaping public health strategies, access to medicines, and infection control in shared spaces.
+https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says
+https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma
+https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/
+https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+
+Climate & Environment
+• Powerful winter storms brought heavy rain, snow, and flooding risks from North Carolina to Maine, stranding motorists and threatening power outages.
+• A global DNA barcoding push has cataloged nearly 1.7 million animal species to monitor biodiversity loss.
+• Despite federal rollbacks, activists secured environmental gains at state and local levels; a UK proposal would create a climate and nature service to engage youth.
+• Extreme weather in 2026 caused tens of thousands of deaths globally; Kashmir saw deadly snowfall and avalanches, while macaques’ adaptability offers insights on thriving in human-dominated environments.
+Why it matters: Climate hazards are intensifying even as local initiatives and scientific tools strive to track biodiversity and build resilience.
+https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow
+https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks
+https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs
+https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026
+https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan
+
+Science & Technology
+• Heading into 2027, space milestones include NASA’s Artemis III “short stack” SLS rollout for fueling tests and continued JWST discoveries.
+• A major scientific publisher suffered a five-day outage due to a cybersecurity incident, disrupting access to research.
+• Researchers reported a method to recover over 70% of rare earth elements from aluminum refinery waste, potentially easing supply risks.
+• Advances include predictive methods for magnetic structures in spintronics and more efficient detection of quantum coherence.
+Why it matters: Space progress, research infrastructure resilience, and materials innovation are converging to shape scientific capability and industrial supply chains.
+https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/
+https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live
+https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/
+https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/
+https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html
+
+Entertainment
+• Marvel’s “Avengers: Doomsday” led box offices in South Korea and China, helping Disney surpass $6B globally in 2026.
+• Aaron Taylor-Johnson praised Robert Pattinson’s selection as the next James Bond; TV critics crowned 2026’s top series and listed standout sci-fi films.
+• Bing Crosby’s “Ultimate Christmas” returned the late star to No. 1 for the first time since 1958, setting a Billboard record.
+• Industry shifts include uncertainty for Paramount and Warner Bros. archives amid consolidation and creators expanding sports crossover deals.
+Why it matters: Global franchise strength, legacy catalog stewardship, and evolving media-business models continue to define entertainment economics and culture.
+https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/
+https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/
+https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/
+https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/
+https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary
+https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/
+
+Art & Culture
+• Straw embedded in plaster helped date the sealing of China’s Dunhuang “Library Cave,” illuminating when more than 60,000 manuscripts and artworks were hidden.
+• Italy reopened investigation into filmmaker Pier Paolo Pasolini’s 1975 murder, raising hopes for answers in 2027.
+• “Hamilton” canceled China and Hong Kong tour dates after approvals fell through; Billie Lourd reflected on grief a decade after her mother Carrie Fisher’s death.
+Why it matters: Fresh insights and unresolved histories highlight the tension between cultural preservation, state control, and personal remembrance.
+https://phys.org/news/2026-12-bits-straw-reveal-china-library.html
+https://variety.com/2026/film/global/pier-paolo-pasolini-murder-investigation-2027-1236984931/
+https://www.hollywoodreporter.com/lifestyle/arts/hamilton-forced-to-cancel-tour-dates-in-china-hong-kong-1236786352/
+https://www.rollingstone.com/tv-movies/tv-movie-news/billie-lourd-carrie-fishers-10-year-death-anniversary-grief-1235683920/
+
+Sports
+• The Cavaliers’ Jarrett Allen logged a double-double while playing in Converse Chuck Taylors, an unusual footwear choice drawing fan attention.
+• England face a historic chase after David Bedingham’s 182 put South Africa in control of the second Test at Centurion.
+• Fishery Lane shocked as a 33-1 winner of the Welsh Grand National; Final Demand captured the Savills Chase at Leopardstown.
+• Hibernian must partially close their North Stand after repeated pyrotechnic displays; NFL highlights included a one-handed catch by Baltimore’s Ja’Kobi Lane.
+Why it matters: From upsets and standout performances to fan conduct sanctions, the sports landscape continues to blend tradition, spectacle, and safety.
+https://hypebeast.com/2026/12/jarrett-allen-converse-chuck-taylor-all-star-cavaliers-wizards
+https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss
+
+Longevity & Anti-Aging
+• New research shows post-translational changes can switch SIRT6 from aiding DNA repair to suppressing LINE1 transposons, informing strategies to modulate aging pathways.
+• Exposure to particulate air pollution correlates with faster biological aging in clock measures, reinforcing links between environmental factors, inflammation, and age-related disease.
+Why it matters: Understanding molecular switches and environmental accelerants of aging can guide targeted interventions and public health policy to extend healthy lifespan.
+https://www.fightaging.org/archives/2026/12/sirt6-is-involved-in-both-dna-repair-and-suppression-of-line1-transposons/
+https://www.fightaging.org/archives/2026/12/an-example-of-particulate-air-pollution-correlating-with-accelerated-biological-age-measures/
